@@ -1,14 +1,16 @@
 # Chesca Lux
 
-*The intersection between enterprise and human potential.*
+I lead business development at [LUXYE](https://luxye.org). I build partnerships and design software for operations teams.
 
-I lead business development at [LUXYE](https://luxye.org), where I build partnerships and develop software for business operations.
+**Every number should be traceable. Every assumption should be open to challenge.**
 
 ## Field notes · 01
 
-### Which storefront takes less cash to open?
+### The price of a better offer
 
-Two landlords offer the same space at the same rent. One offers a bigger buildout allowance. The other pays the contractor directly. Which would you take?
+Two landlords offer identical spaces at the same rent. One offers an extra $10,000 toward the buildout.
+
+Before I compare the offers, I ask one question. *Who pays the contractor on the day the invoice is due?*
 
 | Illustrative costs | Lease A | Lease B |
 | :--- | ---: | ---: |
@@ -32,10 +34,10 @@ This fictional example isolates payment timing. It excludes financing costs and 
 
 </details>
 
-## What should I build next?
+## Propose a case
 
 [Compare lease offers](https://github.com/chescalux/chescalux/issues/new?title=Lease%20comparison%20%C2%B7%20&body=Which%20lease%20terms%20are%20hardest%20to%20compare%3F%0A%0APlease%20use%20fictional%20examples%20only.%20This%20conversation%20is%20public.) · [Calculate product margins](https://github.com/chescalux/chescalux/issues/new?title=Product%20margins%20%C2%B7%20&body=Which%20cost%20is%20missing%20from%20your%20current%20calculation%3F%0A%0APlease%20use%20fictional%20examples%20only.%20This%20conversation%20is%20public.) · [Suggest a workflow](https://github.com/chescalux/chescalux/issues/new?title=Manual%20workflow%20%C2%B7%20&body=What%20do%20you%20do%20by%20hand%2C%20how%20often%2C%20and%20what%20would%20a%20useful%20result%20look%20like%3F%0A%0APlease%20use%20fictional%20examples%20only.%20This%20conversation%20is%20public.)
 
-These links open public GitHub issues. Please leave out names, client data and confidential numbers.
+Tell me which decision you need to make and what makes it difficult. These links open public GitHub issues. Please leave out names, client data and confidential numbers.
 
 [LinkedIn](https://www.linkedin.com/in/chescalux/) · [Business inquiries](mailto:chescalux@luxye.org)
