@@ -2,7 +2,7 @@
 
 *The intersection between enterprise and human potential.*
 
-I lead business development at [LUXYE](https://luxye.org) and build software for the parts of running a business that still happen by hand.
+I lead business development at [LUXYE](https://luxye.org), where I build partnerships and develop software for business operations.
 
 ## Field notes · 01
 
